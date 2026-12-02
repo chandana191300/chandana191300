@@ -15,7 +15,7 @@ I have worked on several projects across backend development and AI/ML, includin
 - **AI Search Chatbot:** Developed an AI-powered chatbot to help users search for information and get relevant responses.
 - **Phishing Detection System:** Built a machine learning-based system to identify potentially malicious URLs.
 - **Next Word Prediction:** Developed a text prediction project that suggests the next word based on input text.
-- **Other Projects:** To-Do List, Coin Toss Simulator, and other development projects.
+- **Other Projects:** Supply Chain Monitoring,Team Task Manager,
 
 ### 🛠️ Technical Skills
 

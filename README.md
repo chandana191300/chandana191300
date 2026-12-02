@@ -6,7 +6,7 @@ I'm a Computer Science graduate with an interest in **Backend Development, Artif
 
 I have a strong foundation in **Java, Spring Boot, and Spring Security**, with experience in developing RESTful APIs, database integration, authentication, and backend application development. I also have knowledge of Python and AI/ML concepts, and enjoy exploring how intelligent systems can solve practical problems.
 
-### 💻 Projects
+## 💻 Projects
 
 I have worked on several projects across backend development and AI/ML, including:
 
@@ -15,27 +15,18 @@ I have worked on several projects across backend development and AI/ML, includin
 - **AI Search Chatbot:** Developed an AI-powered chatbot to help users search for information and get relevant responses.
 - **Phishing Detection System:** Built a machine learning-based system to identify potentially malicious URLs.
 - **Next Word Prediction:** Developed a text prediction project that suggests the next word based on input text.
-- **Other Projects:** Supply Chain Monitoring,Team Task Manager,
+- **Other Projects:** Supply Chain Monitoring, Team Task Manager, and Demand Forecasting Inventory Planning.
 
-### 🛠️ Technical Skills
+## 🛠️ Technical Skills
 
 - **Languages:** Java, Python (Basics), SQL
 - **Backend:** Spring Boot, Spring Security, REST APIs, JWT, Microservices
-- **AI/ML:** Machine Learning, NLP, Text Prediction, AI Chatbots
-- **Databases:** MySQL, PostgreSQL, MongoDB
+- **Database:** MySQL, PostgreSQL, MongoDB
+- **AI/ML:** Machine Learning, NLP, Python, Scikit-learn
 - **Tools:** Git, GitHub, Postman, Maven
-- **Frontend:** HTML, CSS
 
-### 🎯 Currently Interested In
+## 🌐 Connect with Me
 
-- Backend Development and Microservices
-- Artificial Intelligence and Machine Learning
-- Building scalable and secure applications
-- Learning new technologies and improving my development skills
+- LinkedIn:[https://www.linkedin.com/in/p-v-chandana-685922275](https://www.linkedin.com/in/p-v-chandana-685922275)
 
-### 🌐 Connect With Me
 
-- LinkedIn: [https://www.linkedin.com/in/p-v-chandana-685922275](https://www.linkedin.com/in/p-v-chandana-685922275)
-- GitHub: [chandana191300](https://github.com/chandanareddy191300)
-
-Thanks for visiting my profile! 😊
